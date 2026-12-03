@@ -124,12 +124,9 @@ try {
     header('Location: ' . BASE_URL . '/app/' . $_SESSION['user_role'] . '/index.php');
     exit;
 
-} catch (Throwable $e) {
-    // TEMPORARY DEBUGGING: Show error on screen instead of redirecting.
-
-    echo "<h1>OAuth Error</h1>";
-    echo "<p>" . htmlspecialchars($e->getMessage()) . "</p>";
-    echo "<pre>" . htmlspecialchars($e->getTraceAsString()) . "</pre>";
+}   catch (Throwable $e) {
+    error_log('Google OAuth error: ' . $e->getMessage());
+    header('Location: ' . BASE_URL . '/login.php?error=oauth'); 
     exit;
 }
 
