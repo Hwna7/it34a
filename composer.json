@@ -1,5 +1,10 @@
 {
     "require": {
+<<<<<<< HEAD
         "vlucas/phpdotenv": "^5.8"
+=======
+        "vlucas/phpdotenv": "^5.8",
+        "google/apiclient": "^2.20"
+>>>>>>> 08387ff (added .env.sample)
     }
 }

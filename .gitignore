@@ -1,3 +1,6 @@
 .env
+<<<<<<< HEAD
 .env.sample
+=======
+>>>>>>> 08387ff (added .env.sample)
 vendor
