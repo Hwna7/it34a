@@ -4,11 +4,6 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-<<<<<<< HEAD
-    "content-hash": "d5f7f25b83582fd74a4bfb3e697cc92b",
-    "packages": [
-        {
-=======
     "content-hash": "2bd8488c8e68f6f189294d392814d768",
     "packages": [
         {
@@ -275,7 +270,6 @@
             "published-time": "2026-10-29T13:53:15+00:00"
         },
         {
->>>>>>> 08387ff (added .env.sample)
             "name": "graham-campbell/result-type",
             "version": "v1.2.0",
             "source": {
@@ -339,8 +333,6 @@
             "published-time": "2026-08-24T09:07:57+00:00"
         },
         {
-<<<<<<< HEAD
-=======
             "name": "guzzlehttp/guzzle",
             "version": "8.6.2",
             "source": {
@@ -782,7 +774,6 @@
             "published-time": "2026-11-16T10:45:37+00:00"
         },
         {
->>>>>>> 08387ff (added .env.sample)
             "name": "phpoption/phpoption",
             "version": "1.10.0",
             "source": {
@@ -859,8 +850,6 @@
             "published-time": "2026-08-24T01:09:05+00:00"
         },
         {
-<<<<<<< HEAD
-=======
             "name": "psr/cache",
             "version": "3.0.0",
             "source": {
@@ -1197,7 +1186,6 @@
             "published-time": "2026-11-04T11:25:34+00:00"
         },
         {
->>>>>>> 08387ff (added .env.sample)
             "name": "symfony/polyfill-ctype",
             "version": "v1.37.0",
             "source": {
@@ -1453,8 +1441,6 @@
             "published-time": "2026-09-30T10:23:35+00:00"
         },
         {
-<<<<<<< HEAD
-=======
             "name": "symfony/polyfill-php82",
             "version": "v1.43.0",
             "source": {
@@ -1536,7 +1522,6 @@
             "published-time": "2026-09-30T10:23:32+00:00"
         },
         {
->>>>>>> 08387ff (added .env.sample)
             "name": "vlucas/phpdotenv",
             "version": "v5.8.1",
             "source": {
